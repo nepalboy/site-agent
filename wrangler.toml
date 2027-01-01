@@ -4,3 +4,5 @@ compatibility_date = "2026-12-01"
 
 [vars]
 INDEX_URL = "https://raw.githubusercontent.com/nepalboy/site-agent/main/public/index.json"
+
+workers_dev = true
