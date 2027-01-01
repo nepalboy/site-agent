@@ -29,12 +29,33 @@ while ((m = blockRe.exec(source)) !== null) {
   let href = url[2];
   if (href.startsWith("#/") || href.startsWith("/"))
     href = "https://www.nepaliboy.com/" + href.replace(/^\//, "");
+  // Hike difficulty/info, so "medium" / "medium hikes" find medium hikes.
+  const hike = rest.match(
+    /hikeInfo:\s*\{\s*difficulty:\s*["'](Low|Medium|High)["'](?:,\s*expectedTime:\s*["']([^"']*)["'])?(?:,\s*parking:\s*["']([^"']*)["'])?(?:,\s*distance:\s*["']([^"']*)["'])?(?:,\s*elevationGain:\s*["']([^"']*)["'])?/
+  );
+  const hikeTags = hike
+    ? [
+        hike[1].toLowerCase(),
+        `${hike[1].toLowerCase()} difficulty`,
+        `${hike[1].toLowerCase()} hike`,
+        `${hike[1].toLowerCase()} hikes`,
+        "hike",
+        "hikes",
+        "hiking",
+        "difficulty",
+      ]
+    : [];
+  const hikeText = hike
+    ? ` Difficulty: ${hike[1]}. Expected time: ${hike[2] || ""}. Parking: ${hike[3] || ""}. Distance: ${hike[4] || ""}. Elevation: ${hike[5] || ""}.`
+    : "";
   items.push({
     title,
-    description: desc ? desc[2].replace(/\s+/g, " ").trim() : "",
-    tags: tags
-      ? [...tags[1].matchAll(/'([^']+)'/g)].map((t) => t[1])
-      : [],
+    description:
+      (desc ? desc[2].replace(/\s+/g, " ").trim() : "") + hikeText,
+    tags: [
+      ...(tags ? [...tags[1].matchAll(/'([^']+)'/g)].map((t) => t[1]) : []),
+      ...hikeTags,
+    ],
     url: href,
   });
 }
