@@ -1,5 +1,5 @@
 {
-  "built_at": "2027-01-01T02:02:49.991Z",
+  "built_at": "2027-01-01T03:14:33.660Z",
   "items": [
     {
       "title": "Homomorphic Encryption in Python: Compute on Encrypted Medical Data",
@@ -13,7 +13,7 @@
         "privacy",
         "Python"
       ],
-      "url": "https://www.medicsec.com/articles/homomorphic-encryption-python"
+      "url": "https://www.medicsec.com/#/articles/homomorphic-encryption-python"
     },
     {
       "title": "In Pursuit of the Most Beautiful Conference Venue: Cyber Patient Safety Symposium (CPSS) 2026",
@@ -25,7 +25,7 @@
         "CVSS",
         "simulation"
       ],
-      "url": "https://www.medicsec.com/articles/cpss-2026"
+      "url": "https://www.medicsec.com/#/articles/cpss-2026"
     },
     {
       "title": "eSTAR Cybersecurity Deliverables for 510(k) Submissions: The Complete List",
@@ -38,7 +38,7 @@
         "premarket",
         "templates"
       ],
-      "url": "https://www.medicsec.com/articles/estar-cybersecurity-510k"
+      "url": "https://www.medicsec.com/#/articles/estar-cybersecurity-510k"
     },
     {
       "title": "AI Safety Challenges for Medical Devices: Quality Management, Safety Assurance, and Technical Limitations",
@@ -51,7 +51,7 @@
         "PCCP",
         "FDA"
       ],
-      "url": "https://www.medicsec.com/articles/ai-safety-challenges"
+      "url": "https://www.medicsec.com/#/articles/ai-safety-challenges"
     },
     {
       "title": "How to Code Sign, Step by Step",
@@ -63,7 +63,7 @@
         "hashing",
         "encryption"
       ],
-      "url": "/code-signing/"
+      "url": "https://www.medicsec.com/code-signing/"
     },
     {
       "title": "Transposing Cybersecurity-to-Safety Risks in Medical Devices: The Dilemma of Mathematical Conversion vs. Judgmental Linkage",
@@ -74,7 +74,7 @@
         "ISO 14971",
         "hazard analysis"
       ],
-      "url": "https://www.medicsec.com/articles/cyber-safety-dilemma"
+      "url": "https://www.medicsec.com/#/articles/cyber-safety-dilemma"
     },
     {
       "title": "Evolving Risk Paradigms: Why Medical Device Security Demands a New Approach",
@@ -84,7 +84,7 @@
         "risk management",
         "paradigm"
       ],
-      "url": "https://www.medicsec.com/articles/evolving-risk"
+      "url": "https://www.medicsec.com/#/articles/evolving-risk"
     },
     {
       "title": "Understanding Post-Market Surveillance",
@@ -95,7 +95,7 @@
         "vulnerability management",
         "monitoring"
       ],
-      "url": "https://www.medicsec.com/articles/post-market-surveillance"
+      "url": "https://www.medicsec.com/#/articles/post-market-surveillance"
     },
     {
       "title": "Worksheet A: Cyber Risk Assessment",
@@ -105,7 +105,7 @@
         "risk assessment",
         "vulnerabilities"
       ],
-      "url": "https://www.medicsec.com/templates/worksheet-a"
+      "url": "https://www.medicsec.com/#/templates/worksheet-a"
     },
     {
       "title": "Worksheet B: Cyber Incident Response",
@@ -114,7 +114,7 @@
         "worksheet",
         "incident response"
       ],
-      "url": "https://www.medicsec.com/templates/worksheet-b"
+      "url": "https://www.medicsec.com/#/templates/worksheet-b"
     },
     {
       "title": "Cybersecurity Risk Management Plan",
@@ -125,7 +125,7 @@
         "FDA",
         "510(k)"
       ],
-      "url": "https://www.medicsec.com/templates/risk-management-plan"
+      "url": "https://www.medicsec.com/#/templates/risk-management-plan"
     },
     {
       "title": "Threat Model (STRIDE)",
@@ -137,7 +137,7 @@
         "FDA",
         "510(k)"
       ],
-      "url": "https://www.medicsec.com/templates/threat-model"
+      "url": "https://www.medicsec.com/#/templates/threat-model"
     },
     {
       "title": "Cybersecurity Risk Assessment",
@@ -148,7 +148,7 @@
         "FDA",
         "510(k)"
       ],
-      "url": "https://www.medicsec.com/templates/risk-assessment"
+      "url": "https://www.medicsec.com/#/templates/risk-assessment"
     },
     {
       "title": "Software Bill of Materials (SBOM) Generation Guide",
@@ -160,7 +160,7 @@
         "FDA",
         "510(k)"
       ],
-      "url": "https://www.medicsec.com/templates/sbom-guide"
+      "url": "https://www.medicsec.com/#/templates/sbom-guide"
     },
     {
       "title": "Vulnerability Assessment & Software Support",
@@ -171,7 +171,7 @@
         "FDA",
         "510(k)"
       ],
-      "url": "https://www.medicsec.com/templates/vulnerability-assessment"
+      "url": "https://www.medicsec.com/#/templates/vulnerability-assessment"
     },
     {
       "title": "Security Assessment of Unresolved Anomalies",
@@ -182,7 +182,7 @@
         "FDA",
         "510(k)"
       ],
-      "url": "https://www.medicsec.com/templates/unresolved-anomalies"
+      "url": "https://www.medicsec.com/#/templates/unresolved-anomalies"
     },
     {
       "title": "Cybersecurity Traceability Matrix",
@@ -193,7 +193,7 @@
         "FDA",
         "510(k)"
       ],
-      "url": "https://www.medicsec.com/templates/traceability-matrix"
+      "url": "https://www.medicsec.com/#/templates/traceability-matrix"
     },
     {
       "title": "Cybersecurity Measures & Metrics",
@@ -205,7 +205,7 @@
         "FDA",
         "510(k)"
       ],
-      "url": "https://www.medicsec.com/templates/security-metrics"
+      "url": "https://www.medicsec.com/#/templates/security-metrics"
     },
     {
       "title": "Security Architecture Views",
@@ -216,7 +216,7 @@
         "FDA",
         "510(k)"
       ],
-      "url": "https://www.medicsec.com/templates/architecture-views"
+      "url": "https://www.medicsec.com/#/templates/architecture-views"
     },
     {
       "title": "Security Requirements & Controls",
@@ -228,7 +228,7 @@
         "FDA",
         "510(k)"
       ],
-      "url": "https://www.medicsec.com/templates/security-requirements"
+      "url": "https://www.medicsec.com/#/templates/security-requirements"
     },
     {
       "title": "Cybersecurity Testing Report",
@@ -239,7 +239,7 @@
         "FDA",
         "510(k)"
       ],
-      "url": "https://www.medicsec.com/templates/testing-report"
+      "url": "https://www.medicsec.com/#/templates/testing-report"
     },
     {
       "title": "Cybersecurity Labeling",
@@ -250,7 +250,7 @@
         "FDA",
         "510(k)"
       ],
-      "url": "https://www.medicsec.com/templates/labeling"
+      "url": "https://www.medicsec.com/#/templates/labeling"
     },
     {
       "title": "Cybersecurity Management Plan",
@@ -261,7 +261,7 @@
         "FDA",
         "510(k)"
       ],
-      "url": "https://www.medicsec.com/templates/management-plan"
+      "url": "https://www.medicsec.com/#/templates/management-plan"
     }
   ]
 }

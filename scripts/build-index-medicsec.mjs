@@ -24,7 +24,7 @@ for (const m of source.matchAll(
     title: m[2].replace(/\\'/g, "'"),
     description: m[3].replace(/\\'/g, "'"),
     tags: tags ? [...tags[1].matchAll(/'([^']+)'/g)].map((t) => t[1]) : [],
-    url: ext ? ext[1] : `https://www.medicsec.com/articles/${m[1]}`,
+    url: ext ? (ext[1].startsWith('http') ? ext[1] : `https://www.medicsec.com${ext[1]}`) : `https://www.medicsec.com/#/articles/${m[1]}`,
   });
 }
 // Templates: { title: "...", link: "...", description?: "...", tags: [...] }
@@ -37,7 +37,7 @@ for (const m of source.matchAll(
     title: m[1],
     description: desc ? desc[1] : "MedicSec eSTAR cybersecurity template.",
     tags: tags ? [...tags[1].matchAll(/'([^']+)'/g)].map((t) => t[1]) : [],
-    url: `https://www.medicsec.com${m[2]}`,
+    url: `https://www.medicsec.com/#${m[2]}`,
   });
 }
 
