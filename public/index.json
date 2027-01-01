@@ -1,0 +1,402 @@
+{
+  "built_at": "2027-01-01T01:11:18.665Z",
+  "items": [
+    {
+      "title": "Real-Time Celebrations Map",
+      "description": "Watch the New Year sweep across the planet in real time — 33 cities from Kiritimati to Pago Pago on a live world map, with ticking clocks, local greetings, and fireworks the moment each city crosses midnight.",
+      "tags": [
+        "Live",
+        "World Map",
+        "New Year"
+      ],
+      "url": "https://www.nepaliboy.com/celebrations-map/"
+    },
+    {
+      "title": "Traversing With Time",
+      "description": "Personal travel stories and trekking guides from Nepal, Tanzania, and beyond. Read about my Everest Base Camp trek in the Himalayas, climbing Mount Kilimanjaro, high-altitude hiking tips, and cultural experiences from concerts to mountain villages across continents.",
+      "tags": [
+        "Travel",
+        "Nepal",
+        "Himalayas",
+        "Trekking"
+      ],
+      "url": "https://nepalboy.github.io/Travelnew/#/"
+    },
+    {
+      "title": "MedicSec",
+      "description": "A practical platform for building safe and secure medical devices. I write about medical device cybersecurity, product security, functional safety, risk management, and compliance with standards like IEC 62304 and ISO 14971 — integrating the processes, people, and technologies that protect patients.",
+      "tags": [
+        "Medical Devices",
+        "Cybersecurity",
+        "IEC 62304",
+        "ISO 14971"
+      ],
+      "url": "https://www.medicsec.com/"
+    },
+    {
+      "title": "Picture Speaks",
+      "description": "A curated gallery of 40+ photographs from my travels — from the peaks of Kilimanjaro to the streets of Kathmandu. Browse travel photography featuring Himalayan landscapes, Nepali culture and food, wildlife, and adventure sports, each image with the story behind it.",
+      "tags": [
+        "Photography",
+        "Himalayas",
+        "Nepal",
+        "Travel"
+      ],
+      "url": "https://www.nepaliboy.com/#/gallery"
+    },
+    {
+      "title": "San Diego Soccer",
+      "description": "Covering San Diego's soccer culture: San Diego FC in Major League Soccer, the vibrant youth soccer scene, community tournaments, and matchday experiences around America's Finest City. Schedules, stories, and snapshots from the stands and the sidelines.",
+      "tags": [
+        "Soccer",
+        "San Diego FC",
+        "MLS",
+        "San Diego"
+      ],
+      "url": "https://soccer.nepaliboy.com/"
+    },
+    {
+      "title": "The Hope",
+      "description": "The Hope: A Memoir from the Foothills of the Himalayas — my book about growing up in Nepal during wartime, living with bipolar disorder, pursuing education against the odds, immigrating to the United States, and holding on to hope through it all. Available in paperback and ebook.",
+      "tags": [
+        "Book",
+        "Memoir",
+        "Nepal",
+        "Immigration"
+      ],
+      "url": "https://www.amazon.com/Hope-Foothills-Himalayas-education-immigration/dp/1801287775"
+    },
+    {
+      "title": "My Muse Everest",
+      "description": "Meet Everest, my AI assistant built with Muse. I log a daily journal of everything we build together — websites, tools, automation, and creative projects — part experiment, part field notes on living and working alongside artificial intelligence.",
+      "tags": [
+        "AI",
+        "Muse",
+        "Assistant",
+        "Projects"
+      ],
+      "url": "https://ilovemuse.blog/"
+    },
+    {
+      "title": "I Love Immigration",
+      "description": "Practical immigration resources: F-1 student visa guides, work visa news, legal migration explainers, and real stories from people who made the journey. Written from my own experience immigrating from Nepal to the United States, plus curated updates on immigration policy.",
+      "tags": [
+        "Immigration",
+        "F-1 Visa",
+        "Student Visas",
+        "Legal Migration"
+      ],
+      "url": "https://iloveimmigration.blog/"
+    },
+    {
+      "title": "Meet Me and Muse Everest at LinkedIn",
+      "description": "Follow my professional journey in medical device cybersecurity and safety, plus daily notes from my AI building experiments. I write about product security, healthcare technology, and the intersection of engineering and real life.",
+      "tags": [
+        "LinkedIn",
+        "Cybersecurity",
+        "Connect"
+      ],
+      "url": "https://www.linkedin.com/in/ravidhungel/"
+    },
+    {
+      "title": "Mount Woodson — Dec 26, 2026 Hike",
+      "description": "Potato Chip Rock is the popular name. The mountain itself is literally Mount Woodson. A very wet trail after the rain, three eagles overhead, a busy friendly trail, and a summit 360 arrow-mapped peak by peak — ocean west, Iron Mountain due south. The rock that looked broken from below was intact at the top. 8 miles, 2,000 feet of gain, 3 hours 32 minutes, ending with fishing people and black dogs swimming in Lake Poway.",
+      "tags": [],
+      "url": "https://www.nepaliboy.com/mount-woodson/"
+    },
+    {
+      "title": "Hot Springs Mountain — Dec 20, 2026 Hike",
+      "description": "It was a beautiful Sunday morning. We drove all the way from San Diego to the trailhead of Hot Springs Mountain — the highest peak in San Diego County at 6,533 feet. Windy, flat, and beautiful on top, with a summit compass from the snow peaks in the north to the Salton Sea in the east. 3 hours 58 minutes, trailhead to trailhead. Hike type: Medium.",
+      "tags": [],
+      "url": "https://www.nepaliboy.com/hot-springs-mountain/"
+    },
+    {
+      "title": "Black Mountain — Dec 15, 2026 Hike",
+      "description": "From the PQ water tank service road up the Manzanita Loop Trail to the 1,554-foot Black Mountain summit — impossibly green, still-wet trails, a muddy stretch, and a labelled 360° panorama from San Clemente Island to Mt Woodson. 4.13 miles in 2 hours 44 minutes. Hike type: Easy.",
+      "tags": [],
+      "url": "https://www.nepaliboy.com/black-mountain/"
+    },
+    {
+      "title": "Navigating Eastern Caribbean on Icon of the Seas",
+      "description": "Ten days on the world's largest cruise ship — St. Maarten, St. Thomas, a day at CocoCay, and Thanksgiving somewhere out in the ocean, November 20–29, 2026.",
+      "tags": [],
+      "url": "https://nepalilad.blogspot.com/2026/11/navigating-eastern-caribbean-on-icon-of.html"
+    },
+    {
+      "title": "Hiking Cowles Mountain in Dashain - Oct 2026",
+      "description": "San Diego's most popular hike on a crystal-clear October morning: a full parking lot by 8 AM, the 1,591-foot summit — the highest point in the city — and 360-degree views from the ocean to the eastern mountains.",
+      "tags": [],
+      "url": "https://nepalilad.blogspot.com/2026/10/hiking-cowles-mountain-in-dashain-oct.html"
+    },
+    {
+      "title": "Exploring South and North Fortuna: Jewels of Mission Trails",
+      "description": "Mission Trails Regional Park is San Diego's backyard wilderness, and the twin peaks of South and North Fortuna are its best half-day hike. Trailhead directions, elevation profiles, and photos from a weekend traverse of both summits.",
+      "tags": [],
+      "url": "https://nepalilad.blogspot.com/2026/09/exploring-south-and-north-fortuna.html"
+    },
+    {
+      "title": "The Most Beautiful Scenic Hike of San Diego: Torrey Pines",
+      "description": "Torrey Pines State Natural Reserve has some of the most dramatic coastal scenery in Southern California — sandstone cliffs, rare Torrey pine trees, and sweeping views of the Pacific. My photo walk through the reserve, with trail notes and the best overlooks.",
+      "tags": [],
+      "url": "https://nepalilad.blogspot.com/2026/09/the-most-beautiful-scenic-hike-of-san.html"
+    },
+    {
+      "title": "Knott's Berry Farm with Ryan and Ella.",
+      "description": "We drove up from San Diego with real excitement — the kind only a theme park day can bring. There was no traffic at all, and we reached the park pretty early, which felt like a small victory before the day even began. Lunch at the chicken place was good. Mrs. Knott's famous…",
+      "tags": [],
+      "url": "https://nepalilad.blogspot.com/2026/08/knotts-berry-farm-with-ryan-and-ella.html"
+    },
+    {
+      "title": "Ed Sheeran Live at Petco Park.",
+      "description": "Ryan and I went to Petco Park to watch Ed Sheeran live on his LOOP Tour. A stadium show, right here in San Diego — the kind of night you say yes to without thinking twice. Sigrid opened the evening, warming up the crowd as the stadium filled in. The sun was still up, the…",
+      "tags": [],
+      "url": "https://nepalboy.github.io/Travelnew/#/post/ed-sheeran-petco-park"
+    },
+    {
+      "title": "Trip to Aconcagua [22,841 ft].",
+      "description": "In contrast, the Andes of South America—where Aconcagua reigns supreme—offer a different kind of majesty. Spanning the entire length of the continent, the Andes are the longest continental mountain range in the world. They feel older, more expansive, and rugged in a way that…",
+      "tags": [],
+      "url": "https://nepalilad.blogspot.com/2026/01/trip-to-aconcagua-22841-ft.html"
+    },
+    {
+      "title": "Shakira Shakes Snapdragon: An Unforgettable Night in San Diego!",
+      "description": "Leaving Rancho Penasquitos at 7:30 PM, it was a long-awaited moment. I was counting the day. It's been a while since I bought a ticket. Shakira for me is an icon of humanity, a divine success, an empathy, a sport, human civilization and a unity in the polarized world. It's…",
+      "tags": [],
+      "url": "https://nepalilad.blogspot.com/2025/06/shakira-shakes-snapdragon-unforgettable.html"
+    },
+    {
+      "title": "Hiking Kilimanjaro, the roof of Africa",
+      "description": "“Jambo Jambo Bwana Habari Gani Nzuri Sana Wageni MwakariBishwa Kilimanjaro” - Kilimanjaro song \\\"Oh, the sheer variety of Kilimanjaro's terrain! It's like stepping through different worlds on a single mountain. You begin in the warmth of an equatorial setting at the base,…",
+      "tags": [],
+      "url": "https://nepalilad.blogspot.com/2025/05/hiking-kilimanjaro-roof-of-africa.html"
+    },
+    {
+      "title": "Hiking Mt. Whitney 2024",
+      "description": "Sep 11, 2024 Onion Valley Camp Ground (9600 ft) - Day 01 Today marks the beginning of our adventure...",
+      "tags": [],
+      "url": "https://nepalilad.blogspot.com/2024/12/hiking-mt-whitney-2024.html"
+    },
+    {
+      "title": "To Everest Base Camp and Back",
+      "description": "The trek to Everest Base Camp (5,364m) is the hardest and most rewarding thing I've done on foot: Lukla's mountain airstrip, Namche Bazaar's teahouses, and sunrise over the Khumbu Icefall. My full day-by-day account, with packing lessons for high-altitude trekking in Nepal.",
+      "tags": [],
+      "url": "https://nepalilad.blogspot.com/2023/12/hiking-to-everest-base-camp.html"
+    },
+    {
+      "title": "Trip to Catalina Island",
+      "description": "It was a beautiful day on December 24, the Chrismas eve and we headed towards the Catalina Island. It was an hour drive from San Diego to Dana point and one hour fifteen minutes via catalina express west in pacific ocean. The Dana point itself was great place to explore with…",
+      "tags": [],
+      "url": "https://nepalilad.blogspot.com/2022/12/trip-to-catalina-island.html"
+    },
+    {
+      "title": "Sky Diving in San Diego, California",
+      "description": "It was the decision that I took at the end of the year, December of 2021. I had always wanted skydiving after seeing cool Hollywood television series growing up in Nepal. I searched Google, did some basic research on safety, and figured out that it's 0.003 casualties per 1000…",
+      "tags": [],
+      "url": "https://nepalilad.blogspot.com/2021/12/sky-diving-in-san-diego-california.html"
+    },
+    {
+      "title": "Southern California : Hike to Palomar Mountain ( 6138 ft)",
+      "description": "It was a beautiful day on April 11, 2021, I have decided to hike to Mt. Palomar, 6138 Ft in altitude. We decided to park the car in the 95/76 intersection (33.32953375294505, -117.16200644173152) and do the car pooling. It was about 1 hr 40m from the northern part of San…",
+      "tags": [],
+      "url": "https://nepalilad.blogspot.com/2021/04/southern-california-hike-to-palomar.html"
+    },
+    {
+      "title": "A lifetime volunteering opportunity at Petco COVID vaccination site",
+      "description": "It was the climax of COVID pandemic in early 2021 but the light was in the tunnel. The two vaccines moderna and pfizer were already in the market and the challenge across the world is how to administer and manage the supply chain of these vaccines beside the manufacturing and…",
+      "tags": [],
+      "url": "https://nepalilad.blogspot.com/2021/03/a-lifetime-volunteering-opportunity-at.html"
+    },
+    {
+      "title": "Trip to Portland, Oregon - A mixed feelings of euphoria and despair",
+      "description": "Welcome to the Portland, Oregon where mountains meet the Pacific. America's one of the finest city with sustainability ingrained in the genetics and the liberalism hyped for generations to generation, unequivocally as most liberal cities, the homelessness thrives! - what went…",
+      "tags": [],
+      "url": "https://nepalilad.blogspot.com/2018/10/trip-to-portland-oregon-mixed-feelings.html"
+    },
+    {
+      "title": "Paragliding in Pokhara: Soaring Over the Himalayas",
+      "description": "Pokhara is arguably the best place in the world for paragliding, and for good reason. Nestled at the foot of the Annapurna range, it offers stable thermals and views that are simply unparalleled. The experience of soaring alongside hawks and eagles, with the white peaks of…",
+      "tags": [],
+      "url": "https://nepalboy.github.io/Travelnew/#/post/paragliding-pokhara"
+    },
+    {
+      "title": "Traveling in Himalayas : Experiencing cultural and natural diversity of Nepal",
+      "description": "The trail looks truly natural and aesthetically pleasant. The indispensable sage to hike and feel the himalayas surmounts by the superiority of nature and the cultural depth of the region. Experiencing the diverse landscapes from lush valleys to high altitude passes is a…",
+      "tags": [],
+      "url": "https://nepalilad.blogspot.com/2017/05/traveling-in-himalayas-experiencing.html"
+    },
+    {
+      "title": "Hiking Anza-Borrego Desert State Park",
+      "description": "It was early morning on March 18, 2017 when David, Mariya and myself decided to hike on Anza Borego Desert, 94 miles north east from San Diego. It has been quite foggy morning for last couple of weeks as the day temperature rises on San Diego . With the rise in temperature in…",
+      "tags": [],
+      "url": "https://nepalilad.blogspot.com/2017/04/hiking-anza-borrego-desert-state-park.html"
+    },
+    {
+      "title": "2015 - Conundrum of Nature",
+      "description": "It was on early February I knew that I am moving to San Diego. When I started to share my new destiny , many people were not only amazed , but shocked and jealous. Poor me,I even don't know what it means to me as i was driven by the immigration chaos , that hunted me for some…",
+      "tags": [],
+      "url": "https://nepalilad.blogspot.com/2016/06/2015-conundrum-of-nature.html"
+    },
+    {
+      "title": "Road Trip - Kansas City to San Diego in Nutshell",
+      "description": "Traveling all the way from the Geographic Mean of United States to the south west city , San Diego was really exciting and fun. I had traveled to Acadia National Park couple of years back on 2009 and it just look so amazing when I see the map that I have been to North Eastern…",
+      "tags": [],
+      "url": "https://nepalilad.blogspot.com/2015/03/road-trip-kansas-to-san-diego-in.html"
+    },
+    {
+      "title": "Lawrence in Nutshell",
+      "description": "<!-- @page { margin: 0.79in } P { margin-bottom: 0.08in } --> Lawrence, Kansas is a small beautiful town in the western outskirt of Kansas City and 245 miles east from Geographic Center of US, Lebanon, Kansas. The sixth largest city in the state of Kansas with the population…",
+      "tags": [],
+      "url": "https://nepalilad.blogspot.com/2013/07/lawrence-in-nutshell.html"
+    },
+    {
+      "title": "Reminiscent of Carbondale 11/12 and Inspiring : Five L",
+      "description": "Its been almost three weeks after my graduation. Graduating again after ten years!! After applying for more than 150 job applications, I started getting opportunities to have phone interviews. I had more than thirty interviews, each of them lasting almost an hour, and more…",
+      "tags": [],
+      "url": "https://nepalilad.blogspot.com/2013/01/reminiscent-of-carbondale-1112-and.html"
+    },
+    {
+      "title": "Fall of 2012:Reinventing Myself....",
+      "description": "Light At The End of The Tunnel : source: vidomosti-ua.com Time was moving faster than ever and the life is traversing through the continuum of metamorphosis, swinging like a virtuous cycle of weather in mid-west. The change would be inherently different and complete the…",
+      "tags": [],
+      "url": "https://nepalilad.blogspot.com/2012/11/fall-of-2012.html"
+    },
+    {
+      "title": "The Change.....Summer of 2012",
+      "description": "The long summer days were fading further away towards the end but were naturally gorgeous. The temperature was crazy rises hundreds for a week and cools down little in a while, taking us to and fro in a natural helm. The school and Carbondale looked utterly deserted. We made…",
+      "tags": [],
+      "url": "https://nepalilad.blogspot.com/2012/09/the-changesummer-of-2012.html"
+    },
+    {
+      "title": "2012 to 2069 - The Game of Number",
+      "description": "When I pull the curtain of window in bedroom, the white snow has already covered the ground. It was the first snow of the season. We were about to leave for a trip of 2700 miles all the way to New York from Illinois. That was one of my dreams to travel all the way from…",
+      "tags": [],
+      "url": "https://nepalilad.blogspot.com/2012/04/2012-to-2069-game-of-number.html"
+    },
+    {
+      "title": "24*7*365 days – Cocktail of Past, Present, and Future.",
+      "description": "The clock ticks seamlessly for 365 days. The beautiful greenery are gone; trees are hibernating for the snow that might precipitate any time. They look insanely naked, utterly natural, and blatantly transparent.The sun loves to hide, most of the time. I didn’t realize that…",
+      "tags": [],
+      "url": "https://nepalilad.blogspot.com/2011/12/247365-days-cocktail-of-past-present.html"
+    },
+    {
+      "title": "Fall in Carbondale",
+      "description": "The Garden of Rocks, IL is a colossal pinnacle of rock that tranquilizes the thought far beyond the horizon. As we watched the Shawnee National Forest, we can feel ourselves in the foothill of Himalayas in front of us, mesmerizing the wonderful high cliffs and rocks with…",
+      "tags": [],
+      "url": "https://nepalilad.blogspot.com/2011/10/fall-in-carbondale.html"
+    },
+    {
+      "title": "The Summer of 2011",
+      "description": "As the sun gets more hotter and the days become muggy and humid, the life in carbondale conspicuously irks in the mid-day of August. However, the greenish environment and the schools dynamics with new students keeps the city cunningly vibrant and beautiful, leaving back the…",
+      "tags": [],
+      "url": "https://nepalilad.blogspot.com/2011/08/summer-of-2011.html"
+    },
+    {
+      "title": "After Six Months....",
+      "description": "The days have already started to creep, inherently long and dry, explicitly muggy and humid, life seem to freeze in the mid-day and waiting for more severe hot weather to experience. The hot weather has puffy effect in the life-style of an individual compelling them to stay…",
+      "tags": [],
+      "url": "https://nepalilad.blogspot.com/2011/06/after-six-months.html"
+    },
+    {
+      "title": "The Wind Moves On..........",
+      "description": "It was blatantly a horrifying and a thrilling experience when tornado was about to hit the Carbondale. As usual I used to hear the Tornado warning siren every Tuesday in the school and used to be curious of its importance and its existence in the beginning. The tornado passed…",
+      "tags": [],
+      "url": "https://nepalilad.blogspot.com/2011/05/wind-moves-on.html"
+    },
+    {
+      "title": "After 100 Days",
+      "description": "It’s been more than hundred days now. Life keeps moving faster than before, conspicuously with the insignia of hope and ambitions flying higher and faster than ever. The school keeps on making me busy and I was moving vividly in the vicinity of indulgent philosophy towards…",
+      "tags": [],
+      "url": "https://nepalilad.blogspot.com/2011/04/after-100-days.html"
+    },
+    {
+      "title": "After One Month",
+      "description": "The change is inevitable. The change in life, the weather, the need, the perceptions and even ideologies changes with time although it has not been reflected so much inside and outside. It has been more than a month in Carbondale and still I am wondering about my past life…",
+      "tags": [],
+      "url": "https://nepalilad.blogspot.com/2011/02/after-one-month.html"
+    },
+    {
+      "title": "Transition I",
+      "description": "Even after traveling thousands of miles, the transition continues. I was really worried abut my long and hectic travel as I have to travel more than thirty six hours. Traveling for the first time in plane was fun after that it has always been the pain in an ass. The military…",
+      "tags": [],
+      "url": "https://nepalilad.blogspot.com/2011/01/transition-i.html"
+    },
+    {
+      "title": "TRANSITION",
+      "description": "After working for 3028 days in Nepalese Army, I am getting honorable discharge from the Military. It was my choice. I started the career in military at the time when the insurgency was at climax. I still remember the General lauding us during our appointment procession for…",
+      "tags": [],
+      "url": "https://nepalilad.blogspot.com/2010/11/transition.html"
+    },
+    {
+      "title": "US@May 2009 - Reminiscent of past",
+      "description": "May 6, 2009 , Kathmandu After traveling from all the way from Katmandu to St. Louis via Delhi-London-Dallas, it was exhilarating but a long and hectic flight with so many hassles of security checks and stop over. Delhi airport was crowded with many peoples lying in floors…",
+      "tags": [],
+      "url": "https://nepalilad.blogspot.com/2009/09/usmay-2009-reminiscent-of-past.html"
+    },
+    {
+      "title": "The End Begins",
+      "description": "The days were extremely hot and muggy. I could feel hot waves of air passing through my body that was very dry and humid. This summer was completely different compared to my place. It was even difficult to walk in the evening. However, the cloudy days and the fringe showers…",
+      "tags": [],
+      "url": "https://nepalilad.blogspot.com/2007/07/end-begins.html"
+    },
+    {
+      "title": "Under Shadow Of a Green Tree",
+      "description": "Most of the days were very dry and humid. The mercury goes above what we have anticipated and the shadow of green trees that were abundant around the periphery has been our humble friend for a long time. The days were very muggy and sun seems stronger than ever. As I looked…",
+      "tags": [],
+      "url": "https://nepalilad.blogspot.com/2007/06/under-shadow-of-green-tree.html"
+    },
+    {
+      "title": "Civilization and Superiority",
+      "description": "The second longest holiday, the may holiday has started in the first week of the month. Everywhere in the town, especially in front of railway station and Bus Park students were moving with their suitcases and luggage’s. It was funny when a Chinese guy and a girl told me that…",
+      "tags": [],
+      "url": "https://nepalilad.blogspot.com/2007/05/civilization-and-superiority.html"
+    },
+    {
+      "title": "Placidly Quiescent",
+      "description": "When I focus my eye-lens to far edge of the hill-stations, the changes were already been able to moisturize my gray matter. The lovely-hills surrounding us have already been painted by a fresh green layer of virgin leaves. As I focus my eyes near to the surrounding there were…",
+      "tags": [],
+      "url": "https://nepalilad.blogspot.com/2007/04/placidly-quiescent.html"
+    },
+    {
+      "title": "The Turning Point...!",
+      "description": "It was the cold and windy but beautiful evening at Hunan Lu, the food-street of Nanjing. We were roaming around the artificial flowers that were decorated alongside the whole street with our Chinese friends in the last week of spring festival that was wrapping off very soon…",
+      "tags": [],
+      "url": "https://nepalilad.blogspot.com/2007/03/turning-point.html"
+    },
+    {
+      "title": "FADED HOPE AND SILVER LINING",
+      "description": "I finished the book of Secular Humanism by Dr. Kurtz as I was eagerly waiting it with pertinent lust and desire. Certainly, it gave me a lot of pleasure and helped me to vindicate my principles and attitude of secular life. This book is the best book I have ever read in my…",
+      "tags": [],
+      "url": "https://nepalilad.blogspot.com/2007/02/faded-hope-and-silver-lining.html"
+    },
+    {
+      "title": "Numerical Illusion",
+      "description": "The parties to ring out 2006 have been over for almost a month and the confetti has already been cleaned away. Now it's time to look ahead to the New Year with new hopes of aspiration and school of thoughts. However, for many of us it would be nothing more than psychological…",
+      "tags": [],
+      "url": "https://nepalilad.blogspot.com/2007/01/numerical-illusion.html"
+    },
+    {
+      "title": "Food Epiphany and Eating Etiquette",
+      "description": "The minimum temperature is below the freezing point and it accelerates to reach two digits in the mid-day. However, the cold wind will be with you most of the time that has already started to hit the inner tributaries of mind and heart both physically and psychologically.…",
+      "tags": [],
+      "url": "https://nepalilad.blogspot.com/2006/12/food-epiphany-and-eating-etiquette.html"
+    },
+    {
+      "title": "Life is Series of Unpredicted Journeys",
+      "description": "It was the beautiful morning and sun was glowing as usual. However, I could feel differences in its strength and penetration. The sun is not warmer as it used to be and the winter has already knocked us. We went to golden bridges in Qi Jiao. It was one of the cheapest markets…",
+      "tags": [],
+      "url": "https://nepalilad.blogspot.com/2006/12/life-is-series-of-unpredicted-journey.html"
+    },
+    {
+      "title": "Moving to Square One",
+      "description": "The cold but soft wind has already started to blow very gently on early morning. It was fresh air I was inhaling but I could feel something more than that. I have realised that spring is nearby and it’s giving me an acknowledgement that I have a tough but exciting days ahead.…",
+      "tags": [],
+      "url": "https://nepalilad.blogspot.com/2006/11/moving-to-square-one.html"
+    },
+    {
+      "title": "Life in Nanjing, China for a Month",
+      "description": "It was a beautiful evening in the month of June 2006, when I was nominated for a 10-month professional computing course in China. This experience opened my eyes to a vibrant culture and a rapidly advancing technological landscape, marking the beginning of many international…",
+      "tags": [],
+      "url": "https://nepalilad.blogspot.com/2006/10/nanjing-in-nutshell.html"
+    }
+  ]
+}
