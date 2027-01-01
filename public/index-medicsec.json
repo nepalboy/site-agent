@@ -1,6 +1,19 @@
 {
-  "built_at": "2027-01-01T17:22:23.916Z",
+  "built_at": "2027-01-01T17:52:23.003Z",
   "items": [
+    {
+      "title": "How I Designed My First Multi-Agent System",
+      "description": "In 2015 I proposed a multiagent security framework for IoT on IBM's Big Data Hub. On the last day of 2026 I built Ask Everest — a grounded search-and-answer agent on Cloudflare Workers + Gemini serving nepaliboy.com and medicsec.com — plus a brief two-agent stock system. Architecture, failures, and agent security controls, keys blacked out.",
+      "tags": [
+        "multi-agent systems",
+        "LLM agents",
+        "Gemini",
+        "Cloudflare Workers",
+        "agent security",
+        "RBAC"
+      ],
+      "url": "https://www.medicsec.com/#/articles/how-i-designed-my-first-multi-agent-system"
+    },
     {
       "title": "Homomorphic Encryption in Python: Compute on Encrypted Medical Data",
       "description": "Two working Python examples with real output — Paillier (phe) adding encrypted numbers, TenSEAL CKKS multiplying encrypted vectors — plus medical use cases, honest limits, and where it fits the FDA/Section 524B story.",
