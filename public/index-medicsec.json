@@ -1,0 +1,267 @@
+{
+  "built_at": "2027-01-01T02:02:49.991Z",
+  "items": [
+    {
+      "title": "Homomorphic Encryption in Python: Compute on Encrypted Medical Data",
+      "description": "Two working Python examples with real output — Paillier (phe) adding encrypted numbers, TenSEAL CKKS multiplying encrypted vectors — plus medical use cases, honest limits, and where it fits the FDA/Section 524B story.",
+      "tags": [
+        "homomorphic encryption",
+        "Paillier",
+        "TenSEAL",
+        "CKKS",
+        "PHI",
+        "privacy",
+        "Python"
+      ],
+      "url": "https://www.medicsec.com/articles/homomorphic-encryption-python"
+    },
+    {
+      "title": "In Pursuit of the Most Beautiful Conference Venue: Cyber Patient Safety Symposium (CPSS) 2026",
+      "description": "Two days at the Seaside Forum and Ted Scripps Room in La Jolla: AI misreading a medical image during simulation, medical simulation as the cornerstone of learning medicine, security and quality debt, the open CVSS risk-score question, the missing holistic view across standards — and a proposal for three tracks: Red, Green, and Blue.",
+      "tags": [
+        "CPSS",
+        "conference",
+        "patient safety",
+        "CVSS",
+        "simulation"
+      ],
+      "url": "https://www.medicsec.com/articles/cpss-2026"
+    },
+    {
+      "title": "eSTAR Cybersecurity Deliverables for 510(k) Submissions: The Complete List",
+      "description": "Every cybersecurity deliverable FDA expects in an eSTAR 510(k) — drawn from the February 2026 final guidance, with Section 524B statutory must-haves flagged and a fill-in template for each document.",
+      "tags": [
+        "eSTAR",
+        "510(k)",
+        "FDA",
+        "Section 524B",
+        "premarket",
+        "templates"
+      ],
+      "url": "https://www.medicsec.com/articles/estar-cybersecurity-510k"
+    },
+    {
+      "title": "AI Safety Challenges for Medical Devices: Quality Management, Safety Assurance, and Technical Limitations",
+      "description": "A deep dive into where AI strains ISO 13485 design controls and ISO 14971 hazard analysis, the technical limits bounding assurance — plus pointers to FDA AI guidance (PCCP, TPLC, 21 CFR 892.2055).",
+      "tags": [
+        "AI safety",
+        "ISO 14971",
+        "ISO 13485",
+        "IEC 62304",
+        "PCCP",
+        "FDA"
+      ],
+      "url": "https://www.medicsec.com/articles/ai-safety-challenges"
+    },
+    {
+      "title": "How to Code Sign, Step by Step",
+      "description": "Encryption and code signing, step by step — hashing, RSA-4096 and GPG key pairs on Linux, private-key protection, a signing diagram, and an interactive tamper demo. Updated Dec 2026.",
+      "tags": [
+        "code signing",
+        "GPG",
+        "RSA",
+        "hashing",
+        "encryption"
+      ],
+      "url": "/code-signing/"
+    },
+    {
+      "title": "Transposing Cybersecurity-to-Safety Risks in Medical Devices: The Dilemma of Mathematical Conversion vs. Judgmental Linkage",
+      "description": "Exploring why cybersecurity and safety risk management must remain distinct yet coordinated processes, avoiding the pitfalls of mathematical fusion.",
+      "tags": [
+        "safety",
+        "risk management",
+        "ISO 14971",
+        "hazard analysis"
+      ],
+      "url": "https://www.medicsec.com/articles/cyber-safety-dilemma"
+    },
+    {
+      "title": "Evolving Risk Paradigms: Why Medical Device Security Demands a New Approach",
+      "description": "The convergence of digital technologies and clinical functionality in modern medical devices has necessitated a paradigm shift in how risk is assessed and managed.",
+      "tags": [
+        "risk",
+        "risk management",
+        "paradigm"
+      ],
+      "url": "https://www.medicsec.com/articles/evolving-risk"
+    },
+    {
+      "title": "Understanding Post-Market Surveillance",
+      "description": "Key strategies for maintaining security posture after device deployment. Continuous monitoring and vulnerability management are critical.",
+      "tags": [
+        "post-market",
+        "surveillance",
+        "vulnerability management",
+        "monitoring"
+      ],
+      "url": "https://www.medicsec.com/articles/post-market-surveillance"
+    },
+    {
+      "title": "Worksheet A: Cyber Risk Assessment",
+      "description": "Worksheet for cyber risk assessment of medical device vulnerabilities.",
+      "tags": [
+        "worksheet",
+        "risk assessment",
+        "vulnerabilities"
+      ],
+      "url": "https://www.medicsec.com/templates/worksheet-a"
+    },
+    {
+      "title": "Worksheet B: Cyber Incident Response",
+      "description": "Worksheet for a cyber incident response exercise.",
+      "tags": [
+        "worksheet",
+        "incident response"
+      ],
+      "url": "https://www.medicsec.com/templates/worksheet-b"
+    },
+    {
+      "title": "Cybersecurity Risk Management Plan",
+      "description": "MedicSec eSTAR cybersecurity template.",
+      "tags": [
+        "eSTAR",
+        "risk management",
+        "FDA",
+        "510(k)"
+      ],
+      "url": "https://www.medicsec.com/templates/risk-management-plan"
+    },
+    {
+      "title": "Threat Model (STRIDE)",
+      "description": "MedicSec eSTAR cybersecurity template.",
+      "tags": [
+        "eSTAR",
+        "threat model",
+        "STRIDE",
+        "FDA",
+        "510(k)"
+      ],
+      "url": "https://www.medicsec.com/templates/threat-model"
+    },
+    {
+      "title": "Cybersecurity Risk Assessment",
+      "description": "MedicSec eSTAR cybersecurity template.",
+      "tags": [
+        "eSTAR",
+        "risk assessment",
+        "FDA",
+        "510(k)"
+      ],
+      "url": "https://www.medicsec.com/templates/risk-assessment"
+    },
+    {
+      "title": "Software Bill of Materials (SBOM) Generation Guide",
+      "description": "MedicSec eSTAR cybersecurity template.",
+      "tags": [
+        "eSTAR",
+        "SBOM",
+        "software bill of materials",
+        "FDA",
+        "510(k)"
+      ],
+      "url": "https://www.medicsec.com/templates/sbom-guide"
+    },
+    {
+      "title": "Vulnerability Assessment & Software Support",
+      "description": "MedicSec eSTAR cybersecurity template.",
+      "tags": [
+        "eSTAR",
+        "vulnerability",
+        "FDA",
+        "510(k)"
+      ],
+      "url": "https://www.medicsec.com/templates/vulnerability-assessment"
+    },
+    {
+      "title": "Security Assessment of Unresolved Anomalies",
+      "description": "MedicSec eSTAR cybersecurity template.",
+      "tags": [
+        "eSTAR",
+        "unresolved anomalies",
+        "FDA",
+        "510(k)"
+      ],
+      "url": "https://www.medicsec.com/templates/unresolved-anomalies"
+    },
+    {
+      "title": "Cybersecurity Traceability Matrix",
+      "description": "MedicSec eSTAR cybersecurity template.",
+      "tags": [
+        "eSTAR",
+        "traceability",
+        "FDA",
+        "510(k)"
+      ],
+      "url": "https://www.medicsec.com/templates/traceability-matrix"
+    },
+    {
+      "title": "Cybersecurity Measures & Metrics",
+      "description": "MedicSec eSTAR cybersecurity template.",
+      "tags": [
+        "eSTAR",
+        "metrics",
+        "measures",
+        "FDA",
+        "510(k)"
+      ],
+      "url": "https://www.medicsec.com/templates/security-metrics"
+    },
+    {
+      "title": "Security Architecture Views",
+      "description": "MedicSec eSTAR cybersecurity template.",
+      "tags": [
+        "eSTAR",
+        "architecture",
+        "FDA",
+        "510(k)"
+      ],
+      "url": "https://www.medicsec.com/templates/architecture-views"
+    },
+    {
+      "title": "Security Requirements & Controls",
+      "description": "MedicSec eSTAR cybersecurity template.",
+      "tags": [
+        "eSTAR",
+        "security requirements",
+        "controls",
+        "FDA",
+        "510(k)"
+      ],
+      "url": "https://www.medicsec.com/templates/security-requirements"
+    },
+    {
+      "title": "Cybersecurity Testing Report",
+      "description": "MedicSec eSTAR cybersecurity template.",
+      "tags": [
+        "eSTAR",
+        "testing",
+        "FDA",
+        "510(k)"
+      ],
+      "url": "https://www.medicsec.com/templates/testing-report"
+    },
+    {
+      "title": "Cybersecurity Labeling",
+      "description": "MedicSec eSTAR cybersecurity template.",
+      "tags": [
+        "eSTAR",
+        "labeling",
+        "FDA",
+        "510(k)"
+      ],
+      "url": "https://www.medicsec.com/templates/labeling"
+    },
+    {
+      "title": "Cybersecurity Management Plan",
+      "description": "MedicSec eSTAR cybersecurity template.",
+      "tags": [
+        "eSTAR",
+        "management plan",
+        "FDA",
+        "510(k)"
+      ],
+      "url": "https://www.medicsec.com/templates/management-plan"
+    }
+  ]
+}

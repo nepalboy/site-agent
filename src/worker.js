@@ -8,17 +8,33 @@ const MODEL = "gemini-3.5-flash-lite";
 const ALLOWED_ORIGINS = [
   "https://www.nepaliboy.com",
   "https://nepaliboy.com",
+  "https://www.medicsec.com",
+  "https://medicsec.com",
 ];
 
-let indexCache = { at: 0, items: [] };
+const SITES = {
+  nepaliboy: {
+    indexVar: "INDEX_URL",
+    persona:
+      "You are Everest, Ravi Dhungel's Muse AI agent, answering on nepaliboy.com, his personal site.",
+  },
+  medicsec: {
+    indexVar: "INDEX_URL_MEDICSEC",
+    persona:
+      "You are Everest, Ravi Dhungel's Muse AI agent, answering on medicsec.com, his medical-device cybersecurity and safety site. Be precise about FDA, eSTAR, ISO 14971, IEC 62304 terminology.",
+  },
+};
 
-async function loadIndex(env) {
-  if (Date.now() - indexCache.at < 10 * 60 * 1000 && indexCache.items.length)
-    return indexCache.items;
-  const res = await fetch(env.INDEX_URL);
+const indexCache = {};
+
+async function loadIndex(env, site) {
+  const cached = indexCache[site];
+  if (cached && Date.now() - cached.at < 10 * 60 * 1000 && cached.items.length)
+    return cached.items;
+  const res = await fetch(env[SITES[site].indexVar]);
   const data = await res.json();
-  indexCache = { at: Date.now(), items: data.items || [] };
-  return indexCache.items;
+  indexCache[site] = { at: Date.now(), items: data.items || [] };
+  return indexCache[site].items;
 }
 
 function score(item, terms) {
@@ -47,7 +63,7 @@ function search(items, question, limit = 6) {
     .map((r) => r.item);
 }
 
-async function askGemini(env, question, results) {
+async function askGemini(env, site, question, results) {
   const context = results
     .map(
       (r, i) =>
@@ -55,8 +71,8 @@ async function askGemini(env, question, results) {
     )
     .join("\n\n");
   const prompt =
-    "You are the search assistant for nepaliboy.com, Ravi Dhungel's " +
-    "personal site. Answer the visitor's question using ONLY the " +
+    SITES[site].persona +
+    " Answer the visitor's question using ONLY the " +
     "site content below. Be brief (2-4 sentences), friendly, and " +
     "cite sources as [1], [2]. If the content does not answer it, " +
     "say so honestly and suggest the closest link.\n\n" +
@@ -99,13 +115,14 @@ export default {
       return new Response("site-agent: POST /ask", { headers: cors });
 
     try {
-      const { question } = await request.json();
+      const { question, site: siteParam } = await request.json();
+      const site = SITES[siteParam] ? siteParam : "nepaliboy";
       if (!question || question.length > 500)
         return Response.json({ error: "bad question" }, { status: 400, headers: cors });
-      const items = await loadIndex(env);
+      const items = await loadIndex(env, site);
       const results = search(items, question);
       const answer = results.length
-        ? await askGemini(env, question, results)
+        ? await askGemini(env, site, question, results)
         : "I could not find anything on the site about that. Try different words, or browse the projects on the homepage.";
       return Response.json(
         {

@@ -13,10 +13,10 @@ jobs:
       - uses: actions/setup-node@v4
         with:
           node-version: 22
-      - run: node scripts/build-index.mjs
+      - run: node scripts/build-index.mjs && node scripts/build-index-medicsec.mjs
       - run: |
           git config user.name "site-agent"
           git config user.email "actions@github.com"
-          git add public/index.json
+          git add public/index.json public/index-medicsec.json
           git diff --cached --quiet || git commit -m "Update search index"
           git push
